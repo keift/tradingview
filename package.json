@@ -2,7 +2,7 @@
   "name": "tradingview",
   "version": "1.0.0",
   "description": "Scraping from TradingView.",
-  "license": "MIT",
+  "license": "Apache-2.0",
   "homepage": "https://github.com/keift/tradingview",
   "repository": "https://github.com/keift/tradingview",
   "scripts": {
