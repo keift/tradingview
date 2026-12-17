@@ -24,6 +24,7 @@
   },
   "dependencies": {
     "@types/lodash.merge": "^4.6.9",
+    "@types/ws": "^8.18.2",
     "lodash.merge": "^4.6.2",
     "ws": "^8.22.0"
   },
